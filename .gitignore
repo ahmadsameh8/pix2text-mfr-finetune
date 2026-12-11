@@ -1,0 +1,19 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+.ipynb_checkpoints/
+
+# Large model weights & datasets (exceed GitHub 100 MB limit)
+models/
+fermat_package/
+fermat_package.zip
+*.safetensors
+*.onnx
+*.bin
+*.pt
+*.pth
+
+# Ignore large training checkpoints in outputs/, but keep benchmark JSON reports
+outputs/*/*
+!outputs/*/*.json

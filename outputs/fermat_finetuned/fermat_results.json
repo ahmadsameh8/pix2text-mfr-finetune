@@ -1,0 +1,288 @@
+{
+  "before_examples_sweep": [
+    {
+      "config": {
+        "name": "default_greedy",
+        "num_beams": 1,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0,
+        "length_penalty": 1.0,
+        "pad_to_square": false
+      },
+      "metrics": {
+        "wer": 7.128348214285714,
+        "cer": 3.032790353289613,
+        "norm_cer": 2.4938598603419213,
+        "total_sec": 34.4357142079989,
+        "ms_per_image": 4304.464275999862
+      }
+    },
+    {
+      "config": {
+        "name": "pad_square_greedy",
+        "num_beams": 1,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0,
+        "length_penalty": 1.0,
+        "pad_to_square": true
+      },
+      "metrics": {
+        "wer": 5.953125,
+        "cer": 2.7323884070234823,
+        "norm_cer": 2.5673007464483506,
+        "total_sec": 24.049704249999195,
+        "ms_per_image": 3006.2130312498994
+      }
+    },
+    {
+      "config": {
+        "name": "rep_penalty_1.15",
+        "num_beams": 1,
+        "repetition_penalty": 1.15,
+        "no_repeat_ngram_size": 0,
+        "length_penalty": 1.0,
+        "pad_to_square": false
+      },
+      "metrics": {
+        "wer": 6.234375,
+        "cer": 2.4294478527607364,
+        "norm_cer": 1.994221045027691,
+        "total_sec": 23.666711124998983,
+        "ms_per_image": 2958.338890624873
+      }
+    },
+    {
+      "config": {
+        "name": "no_repeat_4gram",
+        "num_beams": 1,
+        "repetition_penalty": 1.1,
+        "no_repeat_ngram_size": 4,
+        "length_penalty": 1.0,
+        "pad_to_square": false
+      },
+      "metrics": {
+        "wer": 1.9486607142857142,
+        "cer": 0.9452083774063889,
+        "norm_cer": 0.9169275222730556,
+        "total_sec": 16.929942374999882,
+        "ms_per_image": 2116.2427968749853
+      }
+    },
+    {
+      "config": {
+        "name": "pad_sq_no_repeat_4gram",
+        "num_beams": 1,
+        "repetition_penalty": 1.1,
+        "no_repeat_ngram_size": 4,
+        "length_penalty": 1.0,
+        "pad_to_square": true
+      },
+      "metrics": {
+        "wer": 2.1216517857142856,
+        "cer": 1.0738311825682252,
+        "norm_cer": 0.9908499879605105,
+        "total_sec": 21.05521679099911,
+        "ms_per_image": 2631.902098874889
+      }
+    },
+    {
+      "config": {
+        "name": "beam4_rep1.15",
+        "num_beams": 4,
+        "repetition_penalty": 1.15,
+        "no_repeat_ngram_size": 4,
+        "length_penalty": 1.0,
+        "pad_to_square": false
+      },
+      "metrics": {
+        "wer": 1.2857142857142858,
+        "cer": 0.7931034482758621,
+        "norm_cer": 0.8439682157476524,
+        "total_sec": 62.53435137499946,
+        "ms_per_image": 7816.7939218749325
+      }
+    },
+    {
+      "config": {
+        "name": "beam4_pad_sq_rep1.15",
+        "num_beams": 4,
+        "repetition_penalty": 1.15,
+        "no_repeat_ngram_size": 4,
+        "length_penalty": 1.0,
+        "pad_to_square": true
+      },
+      "metrics": {
+        "wer": 1.3928571428571428,
+        "cer": 0.8151047175798604,
+        "norm_cer": 0.842523477004575,
+        "total_sec": 31.828188208000938,
+        "ms_per_image": 3978.5235260001173
+      }
+    }
+  ],
+  "best_before_config": {
+    "name": "beam4_rep1.15",
+    "num_beams": 4,
+    "repetition_penalty": 1.15,
+    "no_repeat_ngram_size": 4,
+    "length_penalty": 1.0,
+    "pad_to_square": false
+  },
+  "before_test_default": {
+    "wer": 6.524142757172848,
+    "cer": 2.6114743985194324,
+    "norm_cer": 2.085216640276378,
+    "total_sec": 44.71636558300088,
+    "ms_per_image": 2981.0910388667253
+  },
+  "before_test_tuned": {
+    "wer": 1.867739678096571,
+    "cer": 0.9501542257865515,
+    "norm_cer": 0.9242838635382179,
+    "total_sec": 90.9156914999985,
+    "ms_per_image": 6061.0460999999
+  },
+  "after_examples_sweep": [
+    {
+      "config": {
+        "name": "default_greedy",
+        "num_beams": 1,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0,
+        "length_penalty": 1.0,
+        "pad_to_square": false
+      },
+      "metrics": {
+        "wer": 3.4419642857142856,
+        "cer": 1.7601015443198647,
+        "norm_cer": 1.9629183722610162,
+        "total_sec": 25.161814666000282,
+        "ms_per_image": 3145.2268332500353
+      }
+    },
+    {
+      "config": {
+        "name": "pad_square_greedy",
+        "num_beams": 1,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0,
+        "length_penalty": 1.0,
+        "pad_to_square": true
+      },
+      "metrics": {
+        "wer": 2.828125,
+        "cer": 1.8868203934842396,
+        "norm_cer": 2.0698290392487357,
+        "total_sec": 24.19561083299959,
+        "ms_per_image": 3024.451354124949
+      }
+    },
+    {
+      "config": {
+        "name": "rep_penalty_1.15",
+        "num_beams": 1,
+        "repetition_penalty": 1.15,
+        "no_repeat_ngram_size": 0,
+        "length_penalty": 1.0,
+        "pad_to_square": false
+      },
+      "metrics": {
+        "wer": 1.5089285714285714,
+        "cer": 1.3122487835836683,
+        "norm_cer": 1.4755598362629425,
+        "total_sec": 23.674183458999323,
+        "ms_per_image": 2959.2729323749154
+      }
+    },
+    {
+      "config": {
+        "name": "no_repeat_4gram",
+        "num_beams": 1,
+        "repetition_penalty": 1.1,
+        "no_repeat_ngram_size": 4,
+        "length_penalty": 1.0,
+        "pad_to_square": false
+      },
+      "metrics": {
+        "wer": 1.2767857142857142,
+        "cer": 0.9674211973767718,
+        "norm_cer": 0.9992776306284613,
+        "total_sec": 19.157733874999394,
+        "ms_per_image": 2394.7167343749243
+      }
+    },
+    {
+      "config": {
+        "name": "pad_sq_no_repeat_4gram",
+        "num_beams": 1,
+        "repetition_penalty": 1.1,
+        "no_repeat_ngram_size": 4,
+        "length_penalty": 1.0,
+        "pad_to_square": true
+      },
+      "metrics": {
+        "wer": 1.3850446428571428,
+        "cer": 0.9621324307171567,
+        "norm_cer": 1.0149289670117987,
+        "total_sec": 20.467985041001157,
+        "ms_per_image": 2558.4981301251446
+      }
+    },
+    {
+      "config": {
+        "name": "beam4_rep1.15",
+        "num_beams": 4,
+        "repetition_penalty": 1.15,
+        "no_repeat_ngram_size": 4,
+        "length_penalty": 1.0,
+        "pad_to_square": false
+      },
+      "metrics": {
+        "wer": 1.2332589285714286,
+        "cer": 0.9447852760736196,
+        "norm_cer": 0.9696604863953768,
+        "total_sec": 39.06571124999937,
+        "ms_per_image": 4883.213906249921
+      }
+    },
+    {
+      "config": {
+        "name": "beam4_pad_sq_rep1.15",
+        "num_beams": 4,
+        "repetition_penalty": 1.15,
+        "no_repeat_ngram_size": 4,
+        "length_penalty": 1.0,
+        "pad_to_square": true
+      },
+      "metrics": {
+        "wer": 1.0546875,
+        "cer": 0.8525491855299344,
+        "norm_cer": 0.8971827594509992,
+        "total_sec": 41.88777183400089,
+        "ms_per_image": 5235.971479250111
+      }
+    }
+  ],
+  "best_after_config": {
+    "name": "beam4_pad_sq_rep1.15",
+    "num_beams": 4,
+    "repetition_penalty": 1.15,
+    "no_repeat_ngram_size": 4,
+    "length_penalty": 1.0,
+    "pad_to_square": true
+  },
+  "after_test_default": {
+    "wer": 2.3659902029391184,
+    "cer": 1.5692782233189388,
+    "norm_cer": 1.5999712105945012,
+    "total_sec": 57.13327258299978,
+    "ms_per_image": 3808.884838866652
+  },
+  "after_test_tuned": {
+    "wer": 1.0608817354793563,
+    "cer": 0.8352868599629858,
+    "norm_cer": 0.8330214481070966,
+    "total_sec": 89.93788295800005,
+    "ms_per_image": 5995.85886386667
+  }
+}

@@ -1,0 +1,244 @@
+{
+  "before_examples_sweep": [
+    {
+      "config": {
+        "name": "raw_default_1540",
+        "longest_edge": 1540,
+        "do_sample": true,
+        "temperature": 0.2,
+        "top_p": 0.9,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0
+      },
+      "metrics": {
+        "wer": 0.3371,
+        "cer": 0.2276,
+        "norm_cer": 0.2143,
+        "sec_per_image": 10.54,
+        "total_sec": 84.3
+      }
+    },
+    {
+      "config": {
+        "name": "greedy_1540",
+        "longest_edge": 1540,
+        "do_sample": false,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0
+      },
+      "metrics": {
+        "wer": 0.3683,
+        "cer": 0.2446,
+        "norm_cer": 0.2165,
+        "sec_per_image": 18.34,
+        "total_sec": 146.7
+      }
+    },
+    {
+      "config": {
+        "name": "greedy_1280",
+        "longest_edge": 1280,
+        "do_sample": false,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0
+      },
+      "metrics": {
+        "wer": 0.3616,
+        "cer": 0.2465,
+        "norm_cer": 0.2184,
+        "sec_per_image": 14.78,
+        "total_sec": 118.3
+      }
+    },
+    {
+      "config": {
+        "name": "greedy_1024",
+        "longest_edge": 1024,
+        "do_sample": false,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0
+      },
+      "metrics": {
+        "wer": 0.3661,
+        "cer": 0.2655,
+        "norm_cer": 0.2338,
+        "sec_per_image": 12.96,
+        "total_sec": 103.7
+      }
+    },
+    {
+      "config": {
+        "name": "greedy_1540_rep1.05",
+        "longest_edge": 1540,
+        "do_sample": false,
+        "repetition_penalty": 1.05,
+        "no_repeat_ngram_size": 0
+      },
+      "metrics": {
+        "wer": 0.3147,
+        "cer": 0.2092,
+        "norm_cer": 0.1972,
+        "sec_per_image": 16.95,
+        "total_sec": 135.6
+      }
+    }
+  ],
+  "best_before_config": {
+    "name": "greedy_1540_rep1.05",
+    "longest_edge": 1540,
+    "do_sample": false,
+    "repetition_penalty": 1.05,
+    "no_repeat_ngram_size": 0
+  },
+  "before_test_raw": {
+    "wer": 0.2617,
+    "cer": 0.1733,
+    "norm_cer": 0.1552,
+    "sec_per_image": 10.82,
+    "total_sec": 162.2
+  },
+  "before_test_tuned": {
+    "wer": 0.2491,
+    "cer": 0.1589,
+    "norm_cer": 0.1402,
+    "sec_per_image": 15.27,
+    "total_sec": 229.0
+  },
+  "train_history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.23122836856378448
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.1064558498069851
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.08670374292543986
+    }
+  ],
+  "train_elapsed_sec": 1690.80056925,
+  "after_examples_sweep": [
+    {
+      "config": {
+        "name": "raw_default_1540",
+        "longest_edge": 1540,
+        "do_sample": true,
+        "temperature": 0.2,
+        "top_p": 0.9,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0
+      },
+      "metrics": {
+        "wer": 0.23660714285714285,
+        "cer": 0.17199069177067908,
+        "norm_cer": 0.16084758006260536,
+        "total_sec": 83.70667500000036,
+        "sec_per_image": 10.463334375000045
+      }
+    },
+    {
+      "config": {
+        "name": "greedy_1540",
+        "longest_edge": 1540,
+        "do_sample": false,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0
+      },
+      "metrics": {
+        "wer": 0.24665178571428573,
+        "cer": 0.17410619843452507,
+        "norm_cer": 0.16205152901516975,
+        "total_sec": 82.25561112499963,
+        "sec_per_image": 10.281951390624954
+      }
+    },
+    {
+      "config": {
+        "name": "greedy_1280",
+        "longest_edge": 1280,
+        "do_sample": false,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0
+      },
+      "metrics": {
+        "wer": 0.22991071428571427,
+        "cer": 0.15633594245821875,
+        "norm_cer": 0.141102817240549,
+        "total_sec": 67.65303358300025,
+        "sec_per_image": 8.456629197875031
+      }
+    },
+    {
+      "config": {
+        "name": "greedy_1024",
+        "longest_edge": 1024,
+        "do_sample": false,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0
+      },
+      "metrics": {
+        "wer": 0.22767857142857142,
+        "cer": 0.15527818912629573,
+        "norm_cer": 0.14471466409824224,
+        "total_sec": 54.40080441699956,
+        "sec_per_image": 6.800100552124945
+      }
+    },
+    {
+      "config": {
+        "name": "greedy_1540_rep1.05",
+        "longest_edge": 1540,
+        "do_sample": false,
+        "repetition_penalty": 1.05,
+        "no_repeat_ngram_size": 0
+      },
+      "metrics": {
+        "wer": 0.24888392857142858,
+        "cer": 0.17918341442775546,
+        "norm_cer": 0.16734890440645317,
+        "total_sec": 86.47148233400003,
+        "sec_per_image": 10.808935291750004
+      }
+    }
+  ],
+  "best_after_config": {
+    "name": "greedy_1024",
+    "longest_edge": 1024,
+    "do_sample": false,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0
+  },
+  "after_test_raw": {
+    "wer": 0.16585024492652203,
+    "cer": 0.09685379395434916,
+    "norm_cer": 0.08017849431409241,
+    "total_sec": 139.51295729199956,
+    "sec_per_image": 9.300863819466636
+  },
+  "after_test_tuned": {
+    "wer": 0.17774667599720084,
+    "cer": 0.0945095619987662,
+    "norm_cer": 0.08147401756153735,
+    "total_sec": 78.93293145799998,
+    "sec_per_image": 5.262195430533333
+  },
+  "sample_predictions_after_tuned": [
+    {
+      "file": "img_529_pert_3.1.png",
+      "ref": "Question: \\textbf{Question} If (x + 1, y - 2) = (3, 1) , find the values of x and y . Answer: Since the ordered pairs are equal, the corresponding elements are equal. Therefore, x + 1 = 3 \\quad \\text{and} \\quad y - 2 = 1. Solving we get x =",
+      "pred": "Question: If (x + 1, y - 2) = (3, 1), find the values of x and y. Answer: Since the ordered pairs are equal, the corresponding elements are equal. Therefore, x + 1 = 3 \\quad \\text{and} \\quad y - 2 = 1. Solving we get x = x \\quad \\text{and} "
+    },
+    {
+      "file": "img_468_pert_2.5.png",
+      "ref": "Question: Find $\\text{adj} A$ for A = \\begin{bmatrix} 2 & 3 \\\\ 1 & 4 \\end{bmatrix} Answer: We have A_{11} = 4, \\quad A_{12} = -1, \\quad A_{21} = -3, \\quad A_{22} = 2 Hence, \\text{adj} A = \\begin{bmatrix} A_{11} & A_{21} \\\\ A_{12} & A_{22} \\",
+      "pred": "Question: Find adj A for A = \\begin{bmatrix} 2 & 3 \\\\ 1 & 4 \\end{bmatrix} Answer: We have A_{11} = 4, A_{12} = -1, A_{21} = -3, A_{22} = 2 Hence, adj A = \\begin{bmatrix} A_{11} & A_{21} \\\\ A_{12} & A_{22} \\end{bmatrix} = \\begin{bmatrix} 4 &"
+    },
+    {
+      "file": "img_577_pert_1.3.png",
+      "ref": "Question: Find the roots of the quadratic equation 3x^2 - 2\\sqrt{6}x + 2 = 0 . Answer: 3x^2 - 2\\sqrt{6}x + 2 = 3x^2 - \\sqrt{6}x - \\sqrt{6}x + 2 = \\sqrt{3}x(\\sqrt{3}x - \\sqrt{2}) - \\sqrt{3}(\\sqrt{3}x - \\sqrt{2}) = \\sqrt{3}x(\\sqrt{3}x - \\sqrt",
+      "pred": "Question: Find the roots of the quadratic equation 3x^2 - 2\\sqrt{6x} + 2 = 0. Answer: 3x^2 - 2\\sqrt{6x} + 2 = 3x^2 - \\sqrt{6x} - \\sqrt{6x} + 2 = \\sqrt{3x}(\\sqrt{3x} - \\sqrt{2}) - \\sqrt{3}(\\sqrt{3x} - \\sqrt{2}) = \\sqrt{3x}(\\sqrt{3x} - \\sqrt{"
+    }
+  ]
+}
