@@ -31,6 +31,7 @@ All error rates are reported as **decimal edit-distance ratios** (`0.0` = perfec
 
 ## Repository Contents
 
+- **`best_model/`** *(Ready for Teammates)* — Contains our best fine-tuned LoRA adapter (`lora_adapter/adapter_model.safetensors`, 39 MB — `svd_rank6_soup`), standalone inference script (`run_inference.py`), and step-by-step loading guide (`best_model/README.md`).
 - **`lightonocr2_finetune.ipynb`** *(Recommended)* — Complete end-to-end notebook for `lightonai/LightOnOCR-2-1B`: zero-shot sweep on `examples_gt.csv`, baseline benchmark on `test15_gt.csv`, LoRA fine-tuning (MPS `float32` / CUDA `bfloat16`), post-training benchmarks, and deterministic OCR post-correction.
 - **`pix2text_mfr_finetune.ipynb`** — Complete end-to-end notebook for `breezedeus/pix2text-mfr-1.5`, including exact ONNX → PyTorch `safetensors` weight reconstruction, Hugging Face `Seq2SeqTrainer` (CUDA/MPS/CPU, with the `transformers` 4.5x Seq2Seq unshifted-loss fix), native Apple Silicon MLX fine-tuning, and before/after benchmarking.
 - **`outputs/lightonocr2_finetuned/lightonocr2_results.json`** — Full structured metrics for `LightOnOCR-2-1B`.

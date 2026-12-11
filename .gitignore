@@ -9,6 +9,7 @@ models/
 fermat_package/
 fermat_package.zip
 *.safetensors
+!best_model/lora_adapter/adapter_model.safetensors
 *.onnx
 *.bin
 *.pt
